@@ -1,4 +1,4 @@
-Know The Sharps Disposal Los Angeles
+# Know The Sharps Disposal Los Angeles
 
 
 The term sharps alludes to any sharp instrument or question utilized as a part of the conveyance of medicinal services administrations - including hypodermic needles, suture needles, surgical tool edges, sharp instruments, IV catheters, and extremely sharp edges.
